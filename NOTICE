@@ -1,0 +1,15 @@
+This program is an independent implementation of Herbert Kociemba's two-phase
+algorithm for the 3x3x3 cube, written for the make.fun rubiks-cube-solver-01
+bounty. The coordinate scheme (twist, flip, slice and the phase-2 permutation
+coordinates, with breadth-first pruning tables) follows Kociemba's published
+description of the algorithm (kociemba.org) and its well-known open-source
+implementations, in particular cubejs (MIT License, Copyright (c) 2013-2017
+Petri Lehtinen, Copyright (c) 2018 Ludovic Fernandez) and Chen Shuang's
+min2phase. The competition kit's baseline is make.fun's own port of cubejs,
+MIT licensed; this entry was written from the published algorithm and the
+bounty's scoring rules, and shares no code files with it.
+
+On top of the plain two-phase search, this entry searches six views of each
+cube (three whole-cube axis rotations, each also inverted) under a fixed
+node budget, prunes phase 1 with a third table of (twist, flip) distances,
+and keeps the shortest solution found. It uses Node.js built-in modules only.
