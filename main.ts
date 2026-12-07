@@ -649,7 +649,7 @@ function searchView(cube, maxLength, nodeBudget, first) {
 // cap moves. The cube stops early once its best solution is at most STOP_LEN.
 
 const FIRST_BUDGET = 2000000;
-const TOTAL_NODES = 500000000;
+const TOTAL_NODES = 600000000;
 const STOP_LEN = 15;
 
 function phase1LB(cube) {
